@@ -1,0 +1,15 @@
+# Runtime Node portátil + instalação global do rea-agents (~200 MB) — regenerado por instalar-rea.sh
+.node-runtime/
+*.tgz
+
+# Corpus de terceiros com PII (JWT/e-mail reais de captura) — regenerado por artifacts/buscar-corpus-designarena.sh
+artifacts/designarena-2api/
+
+# Bundles de evidência do REA (~123 MB) — regenerados pelos comandos do relatório §10
+artifacts/evidence-*
+artifacts/jsapp-small/
+artifacts/jsapp-tiny/
+
+# Lixo de execução
+*.log
+.DS_Store
