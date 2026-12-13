@@ -10,6 +10,10 @@ artifacts/evidence-*
 artifacts/jsapp-small/
 artifacts/jsapp-tiny/
 
+# Estado do clone (votos/Elo) — criado em runtime
+clone-designarena/data/
+clone-designarena/config.json
+
 # Lixo de execução
 *.log
 .DS_Store
