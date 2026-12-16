@@ -6,8 +6,10 @@ Workspace de engenharia reversa — **REA (Reverse Engineer Anything) 7.1.0** in
 
 | Arquivo | Descrição |
 |---|---|
+| ⚡ [`clone-designarena/`](clone-designarena/) | **Clone do DesignArena** com **seletor de modelo** + **modo conversa com uma única IA** (streaming) + arena cega com reveal e leaderboard Elo. `node clone-designarena/server.js` → localhost:3000. Modo demo offline incluído |
 | 📖 [`tutorial-rea.md`](tutorial-rea.md) | **Tutorial completo do REA em PT-BR** — instalação, uso com agente IA e via CLI, flags, exemplos reais, links oficiais |
-| 🔍 [`artifacts/relatorio-re-designarena.md`](artifacts/relatorio-re-designarena.md) | **Relatório de reverse engineering** do designarena.ai: stack, autenticação Firebase, superfície de API (28 endpoints), fluxo do torneio cego, roteamento de 5 modelos, leaderboard, anti-bot + evidências REA |
+| 🔍 [`artifacts/relatorio-re-designarena.md`](artifacts/relatorio-re-designarena.md) | **Relatório de reverse engineering** do designarena.ai: stack, autenticação Firebase, superfície de API, fluxo do torneio cego, roteamento de 5 modelos, leaderboard, anti-bot + evidências REA |
+| 🔌 [`artifacts/api-designarena.md`](artifacts/api-designarena.md) | **Referência completa da API do DesignArena** — 37 endpoints (método, rota, payload, resposta, fonte) + auth, terceiros e fluxo curl |
 | ⚙️ [`instalar-rea.sh`](instalar-rea.sh) | Instalação reproduzível do REA neste workspace (Node 26.15.0 portátil + `rea-agents` 7.1.0 + PATH) |
 | 📥 [`artifacts/buscar-corpus-designarena.sh`](artifacts/buscar-corpus-designarena.sh) | Rebaixa o corpus de capturas/bundles usado no relatório (não versionado por conter PII de terceiros) |
 | 📄 [`docs/README_upstream_rea.md`](docs/README_upstream_rea.md) | README upstream do projeto REA (referência) |
@@ -15,9 +17,11 @@ Workspace de engenharia reversa — **REA (Reverse Engineer Anything) 7.1.0** in
 ## Rápido
 
 ```bash
-./instalar-rea.sh        # instala/repara o REA (Node portátil + rea-agents)
-rea --help               # ~230 comandos de análise
-rea doctor               # saúde do ambiente
+./instalar-rea.sh              # instala/repara o REA (Node portátil + rea-agents)
+rea --help                     # ~230 comandos de análise
+rea doctor                     # saúde do ambiente
+
+node clone-designarena/server.js   # roda o CLONE do DesignArena → localhost:3000
 ```
 
 Guias oficiais: **[rea.tools](https://rea.tools/get-started/)** · GitHub: [morluto/rea](https://github.com/morluto/rea) · npm: `rea-agents`
